@@ -26,8 +26,8 @@
 
 <!-- Live Demo Button -->
 <br/>
-<a href="#">
-  <img src="https://img.shields.io/badge/🚀%20Live%20Demo-Coming%20Soon-2563eb?style=for-the-badge" alt="Live Demo"/>
+<a href="https://career-track-gamma.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/🚀%20Live%20Demo-career--track--gamma.vercel.app-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
 </a>
 
 <br/><br/>
@@ -158,7 +158,7 @@ career-track/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/career-track.git
+git clone https://github.com/kanishka735/Career-Track.git
 cd career-track
 
 # 2. Install dependencies
