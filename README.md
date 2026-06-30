@@ -27,7 +27,7 @@
 <!-- Live Demo Button -->
 <br/>
 <a href="https://career-track-gamma.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/🚀%20Live%20Demo-career--track--gamma.vercel.app-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
+  <img src="https://img.shields.io/badge/Live%20Demo-%F0%9F%9A%80%20career--track--gamma.vercel.app-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
 </a>
 
 <br/><br/>
